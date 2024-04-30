@@ -14,7 +14,7 @@
 - **Ejemplo:** "Nuestros Productos" en una página de catálogo de productos.
 
 ### Títulos de Sección (H2)
-- **Tamaño:** 32px / 2rem
+- **Tamaño:** 38px/ 2rem
 - **Uso:** Para títulos que indican nuevas secciones principales dentro de la página.
 - **Ejemplo:** "Testimonios de Clientes" en una página sobre servicios.
 
