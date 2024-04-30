@@ -8,7 +8,7 @@
 - **Ejemplo:** Página de inicio con el slogan "La mejor calidad a tu alcance".
 
 ### Título Principal (H1)
-- **Tamaño:** 45px / 3rem
+- **Tamaño:** 45px 
 - **line-height:** 50px !important;
 - **Uso:** Utilizado para el encabezado más importante y prominente en la página.
 - **Ejemplo:** "Nuestros Productos" en una página de catálogo de productos.
