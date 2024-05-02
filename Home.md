@@ -3,7 +3,7 @@
 ## Diseño Web
 
 ### Texto Destacado Mayor (H1+)
-- **Tamaño:** 50px / 3.125rem
+- **Tamaño:** 45px / 3.125rem
 - **Uso:** Para texto que necesita mayor prominencia que el título principal, ideal para slogans o frases clave que requieren un máximo impacto visual.
 - **Ejemplo:** Página de inicio con el slogan "La mejor calidad a tu alcance".
 
@@ -47,6 +47,11 @@
 - **Tamaño:** 10px - 12px / 0.625rem - 0.75rem
 - **Uso:** Para texto legal y disclaimers.
 - **Ejemplo:** Derechos de autor o términos de servicio en el pie de página.
+
+
+
+
+
 
 ## Diseño Móvil
 
